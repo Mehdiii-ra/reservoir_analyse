@@ -1,0 +1,23 @@
+# ====================================================================
+# RESERVOIR SIMULATION ANALYSIS TOOL - REQUIREMENTS
+# ====================================================================
+# For fresh Python installation (including VS Code users)
+# Installation: pip install -r requirements.txt
+# ====================================================================
+
+# Web Framework
+streamlit>=1.28.0
+
+# Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Visualization
+plotly>=5.14.0
+
+# Excel Support
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Eclipse/Reservoir Simulation Data
+resdata>=0.3.0
